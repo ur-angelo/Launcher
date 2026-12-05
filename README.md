@@ -1,1 +1,1 @@
-# Minecraft.Launcher
+# Launcher
