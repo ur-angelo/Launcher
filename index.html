@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <script>
+    (()=>{oncontextmenu=onselectstart=ondragstart=()=>false;onkeydown=e=>{if(e.key=="F12"||e.ctrlKey&&("uUiIsS".includes(e.key)||e.shiftKey&&"ick".includes(e.key)))e.preventDefault()};document.head.appendChild(Object.assign(document.createElement("style"),{textContent:"*{user-select:none!important;-webkit-user-drag:none!important}"}))})()
+  </script>
+  <title>Minecraft Launcher</title>
+  <meta name="description" content="A fast and simple launcher for Minecraft Java Edition.">
+  <link rel="canonical" href="minecraftlauncher.us.ci">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Minecraft Launcher">
+  <meta property="og:title" content="Minecraft Launcher | A fast and simple launcher for Windows">
+  <meta property="og:description" content="A fast and simple launcher for Minecraft Java Edition. Mods, Fabric, Forge and skins in one place.">
+  <meta property="og:url" content="minecraftlauncher.us.ci">
+  <meta property="og:image" content="minecraftlauncher.us.ci/images/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Minecraft Launcher interface preview">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Minecraft Launcher | A fast and simple launcher for Windows">
+  <meta name="twitter:description" content="A fast and simple launcher for Minecraft Java Edition.">
+  <meta name="twitter:image" content="minecraftlauncher.us.ci/images/og-image.png">
+  <meta name="theme-color" content="#1d9b4f">
+  <link rel="icon" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/favicon.png">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/buttons.css">
+  <link rel="stylesheet" href="css/modal.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <main class="main-section">
+    <img class="logo" src="images/logo.png" alt="Minecraft Java Edition">
+
+    <h3>A fast and simple launcher for Minecraft Java Edition</h3>
+    <h3 class="note">&#9888;&#65039; You need to own a legal copy of Minecraft &#9888;&#65039;</h3>
+
+    <div class="buttons-group0">
+      <button type="button" class="button-text wide" data-download>Download</button>
+      <button type="button" class="button-text wide" data-link="middle">Soon</button>
+      <button type="button" class="button-text wide" data-modal="donate">Donate</button>
+    </div>
+
+    <div class="buttons-group1">
+      <button type="button" class="button-text button-icon" data-link="website" aria-label="Website"><img src="images/icons/globe.svg" alt=""></button>
+      <button type="button" class="button-text button-icon" data-link="youtube" aria-label="YouTube"><img src="images/icons/youtube.svg" alt=""></button>
+      <button type="button" class="button-text button-icon" data-link="discord" aria-label="Discord"><img src="images/icons/discord.svg" alt=""></button>
+    </div>
+  </main>
+
+  <div class="modal" id="donate-modal" role="dialog" aria-modal="true" aria-labelledby="donate-title" hidden>
+    <div class="modal-panel">
+      <button type="button" class="button-text button-icon modal-close" data-close aria-label="Close"><img src="images/icons/close.svg" alt=""></button>
+      <h2 id="donate-title">Donate</h2>
+      <p class="modal-sub">Support the project with crypto. Scan the QR code or copy the address.</p>
+      <div class="wallets" id="donate-wallets"></div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/donate.js"></script>
+</body>
+</html>
